@@ -118,7 +118,8 @@
   .play-all:hover{border-color:var(--coral)}
   .play-all:active{transform:scale(.99)}
   .play-all .dot{color:var(--coral);font-size:1.1rem;line-height:1}
-  .play-all small{font-weight:500;color:var(--ink-soft);font-size:.78rem}
+  .play-all .pa-text{display:flex;flex-direction:column;align-items:center;line-height:1.3}
+  .play-all small{font-weight:500;color:var(--ink-soft);font-size:.76rem}
 
   .track{
     background:var(--card);border:1px solid var(--line);
@@ -248,7 +249,7 @@
   <p class="section-label">Listen · 3 tracks</p>
 
   <button class="play-all" id="playAll" type="button">
-    <span class="dot">▶</span> 세 트랙 이어 듣기 <small>8분 21초 · 자기 전 루틴</small>
+    <span class="dot">▶</span><span class="pa-text">세 트랙 이어 듣기<small>8분 21초 · 자기 전 루틴</small></span>
   </button>
 
   <article class="track" data-src="audio/01-story-korean-warm.mp3" data-title="한국어 동화 구연">
@@ -420,8 +421,8 @@
 
   function allLabel(on){
     return on
-      ? '<span class="dot">❚❚</span> 이어 듣기 멈춤 <small>1번 트랙부터 다시</small>'
-      : '<span class="dot">▶</span> 세 트랙 이어 듣기 <small>8분 21초 · 자기 전 루틴</small>';
+      ? '<span class="dot">❚❚</span><span class="pa-text">이어 듣기 멈춤<small>다시 누르면 처음부터</small></span>'
+      : '<span class="dot">▶</span><span class="pa-text">세 트랙 이어 듣기<small>8분 21초 · 자기 전 루틴</small></span>';
   }
 
   playAllBtn.addEventListener('click', function(){
